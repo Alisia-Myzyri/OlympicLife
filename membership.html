@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Membership - OlympicLife </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Join OlympicLife</h1></header>
+
+  <nav class="navbar">
+
+  <div class="menu-icon" onclick="toggleMenu()">☰</div>
+
+  <div class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="programs.html">Programs</a>
+    <a href="trainers.html">Trainers</a>
+    <a href="membership.html">Membership</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="contact.html">Contact</a>
+    <a href="about.html">About</a>
+  </div>
+
+</nav>
+<main>  
+<section class="membership-section">
+  <div class="membership-grid">
+    <!-- Paketat Basic, Premium, Elite -->
+    <div class="package">
+      <h2>Basic</h2>
+      <p class="price">4000 Lek / month</p>
+      <ul>
+        <li>Access to 1 class</li>
+        <li>Cardio zone</li>
+        <li>Only 3 days per week</li>
+      </ul>
+      <a href="#basic-options" class="btn">View Options</a>
+    </div>
+
+    <div class="package">
+      <h2>Premium</h2>
+      <p class="price">8000 Lek / month</p>
+      <ul>
+        <li>Access to 2 classes </li>
+        <li>Strength & Yoga</li>
+        <li>6 days per week</li>
+      </ul>
+      <a href="#premium-options" class="btn">View Options</a>
+    </div>
+
+    <div class="package elite">
+      <h2>Elite</h2>
+      <p class="price">12,000 Lek / month</p>
+      <ul>
+        <li>Access to all classes</li>
+        <li>Personal Trainer + Nutrition</li>
+        <li>6 days per week</li>
+      </ul>
+      <a href="#elite-options" class="btn">View Options</a>
+    </div>
+  </div>
+</section>
+
+ 
+
+  <!-- ================= BASIC OPTIONS ================= -->
+
+<div id="basic-options" class="modal basic">
+  <div class="modal-content">
+    <h2>Basic Package</h2>
+    <p class="subtitle">Access to 1 class • Only 3 days per week</p>
+
+    <div class="options-grid">
+      <div class="option-card red">
+        <h3>1 Month</h3>
+        <p class="price">4000 Lek</p>
+        <a href="#pay-basic-1" class="btn">Join Now</a>
+      </div>
+
+      <div class="option-card blue">
+        <h3>3 Months</h3>
+        <p class="price">10,800 Lek</p>
+        <a href="#pay-basic-3" class="btn">Join Now</a>
+      </div>
+
+      <div class="option-card green">
+        <h3>6 Months</h3>
+        <p class="price">20,400 Lek</p>
+        <a href="#pay-basic-6" class="btn">Join Now</a>
+      </div>
+
+      <div class="option-card gold">
+        <h3>1 Year</h3>
+        <p class="price">38,400 Lek</p>
+        <a href="#pay-basic-12" class="btn">Join Now</a>
+      </div>
+    </div>
+
+    <a href="#" class="close">Close</a>
+  </div>
+</div>
+
+
+  <!-- ================= PREMIUM OPTIONS ================= -->
+
+<div id="premium-options" class="modal premium">
+  <div class="modal-content">
+    <h2>Premium Package</h2>
+    <p class="subtitle">Access to 2 classes • 6 days per week</p>
+
+    <div class="options-grid">
+      <div class="option-card red">
+        <h3>1 Month</h3>
+        <p class="price">8000 Lek</p>
+        <a href="#pay-premium-1" class="btn">Join Now</a>
+      </div>
+
+      <div class="option-card blue">
+        <h3>3 Months</h3>
+        <p class="price">21,600 Lek</p>
+        <a href="#pay-premium-3" class="btn">Join Now</a>
+      </div>
+
+      <div class="option-card green">
+        <h3>6 Months</h3>
+        <p class="price">40,800 Lek</p>
+        <a href="#pay-premium-6" class="btn">Join Now</a>
+      </div>
+
+      <div class="option-card gold">
+        <h3>1 Year</h3>
+        <p class="price">76,800 Lek</p>
+        <a href="#pay-premium-12" class="btn">Join Now</a>
+      </div>
+    </div>
+
+    <a href="#" class="close">Close</a>
+  </div>
+</div>
+
+
+  <!-- ================= ELITE OPTIONS ================= -->
+
+<div id="elite-options" class="modal elite">
+  <div class="modal-content">
+    <h2>Elite Package</h2>
+    <p class="subtitle">Access to all classes • 6 days per week</p>
+
+    <div class="options-grid">
+      <div class="option-card red">
+        <h3>1 Month</h3>
+        <p class="price">12,000 Lek</p>
+        <a href="#pay-elite-1" class="btn">Join Now</a>
+      </div>
+
+      <div class="option-card blue">
+        <h3>3 Months</h3>
+        <p class="price">32,400 Lek</p>
+        <a href="#pay-elite-3" class="btn">Join Now</a>
+      </div>
+
+      <div class="option-card green">
+        <h3>6 Months</h3>
+        <p class="price">61,200 Lek</p>
+        <a href="#pay-elite-6" class="btn">Join Now</a>
+      </div>
+
+      <div class="option-card gold">
+        <h3>1 Year</h3>
+        <p class="price">115,200 Lek</p>
+        <a href="#pay-elite-12" class="btn">Join Now</a>
+      </div>
+    </div>
+
+    <a href="#" class="close">Close</a>
+  </div>
+</div>
+
+
+  <!-- ================= PAYMENT FORMS ================= -->
+
+  <!-- BASIC -->
+  <div id="pay-basic-1" class="modal payment-modal">
+    <div class="modal-content">
+      <h2>Payment</h2>
+      <form>
+        <input type="text" value="Basic - 1 month" readonly><br><br>
+        <input type="text" value="4000 Lek" readonly><br><br>
+
+        <label>Name:</label><br>
+        <input type="text" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" required><br><br>
+
+        <label>Payment Method:</label><br>
+        <select>
+          <option>Credit Card</option>
+          <option>Debit Card</option>
+          <option>PayPal</option>
+        </select><br><br>      
+        <div class="payment-icons">
+        <img src="images/visa.png" alt="Visa">
+        <img src="images/mastercard.png" alt="MasterCard">
+        <img src="images/paypal.png" alt="PayPal">
+      </div>
+
+        <button type="submit">Confirm Payment</button>
+      </form>
+      <a href="#" class="close">Close</a>
+    </div>
+  </div>
+
+  <div id="pay-basic-3" class="modal payment-modal">
+    <div class="modal-content">
+      <h2>Payment</h2>
+      <form>
+        <input type="text" value="Basic - 3 months" readonly><br><br>
+        <input type="text" value="10800 Lek" readonly><br><br>
+
+        <label>Name:</label><br>
+        <input type="text" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" required><br><br>
+
+        <label>Payment Method:</label><br>
+        <select>
+          <option>Credit Card</option>
+          <option>Debit Card</option>
+          <option>PayPal</option>
+        </select><br><br>
+        <div class="payment-icons">
+        <img src="images/visa.png" alt="Visa">
+        <img src="images/mastercard.png" alt="MasterCard">
+        <img src="images/paypal.png" alt="PayPal">
+      </div>
+
+        <button type="submit">Confirm Payment</button>
+      </form>
+      <a href="#" class="close">Close</a>
+    </div>
+  </div>
+
+  <div id="pay-basic-6" class="modal payment-modal">
+    <div class="modal-content">
+      <h2>Payment</h2>
+      <form>
+        <input type="text" value="Basic - 6 months" readonly><br><br>
+        <input type="text" value="20400 Lek" readonly><br><br>
+
+        <label>Name:</label><br>
+        <input type="text" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" required><br><br>
+
+        <label>Payment Method:</label><br>
+        <select>
+          <option>Credit Card</option>
+          <option>Debit Card</option>
+          <option>PayPal</option>
+        </select><br><br>
+        <div class="payment-icons">
+        <img src="images/visa.png" alt="Visa">
+        <img src="images/mastercard.png" alt="MasterCard">
+        <img src="images/paypal.png" alt="PayPal">
+      </div>
+
+        <button type="submit">Confirm Payment</button>
+      </form>
+      <a href="#" class="close">Close</a>
+    </div>
+  </div>
+
+  <div id="pay-basic-12" class="modal payment-modal">
+    <div class="modal-content">
+      <h2>Payment</h2>
+      <form>
+        <input type="text" value="Basic - 1 year" readonly><br><br>
+        <input type="text" value="38400 Lek" readonly><br><br>
+
+        <label>Name:</label><br>
+        <input type="text" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" required><br><br>
+
+        <label>Payment Method:</label><br>
+        <select>
+          <option>Credit Card</option>
+          <option>Debit Card</option>
+          <option>PayPal</option>
+        </select><br><br>
+        <div class="payment-icons">
+        <img src="images/visa.png" alt="Visa">
+        <img src="images/mastercard.png" alt="MasterCard">
+        <img src="images/paypal.png" alt="PayPal">
+      </div>
+
+        <button type="submit">Confirm Payment</button>
+      </form>
+      <a href="#" class="close">Close</a>
+    </div>
+  </div>
+
+  <!-- PREMIUM -->
+  <div id="pay-premium-1" class="modal payment-modal">
+    <div class="modal-content">
+      <h2>Payment</h2>
+      <form>
+        <input type="text" value="Premium - 1 month" readonly><br><br>
+        <input type="text" value="8000 Lek" readonly><br><br>
+
+        <label>Name:</label><br>
+        <input type="text" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" required><br><br>
+
+        <label>Payment Method:</label><br>
+        <select>
+          <option>Credit Card</option>
+          <option>Debit Card</option>
+          <option>PayPal</option>
+        </select><br><br>
+        <div class="payment-icons">
+        <img src="images/visa.png" alt="Visa">
+        <img src="images/mastercard.png" alt="MasterCard">
+        <img src="images/paypal.png" alt="PayPal">
+      </div>
+
+        <button type="submit">Confirm Payment</button>
+      </form>
+      <a href="#" class="close">Close</a>
+    </div>
+  </div>
+
+  <div id="pay-premium-3" class="modal payment-modal">
+    <div class="modal-content">
+      <h2>Payment</h2>
+      <form>
+        <input type="text" value="Premium - 3 months" readonly><br><br>
+        <input type="text" value="21600 Lek" readonly><br><br>
+
+        <label>Name:</label><br>
+        <input type="text" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" required><br><br>
+
+        <label>Payment Method:</label><br>
+        <select>
+          <option>Credit Card</option>
+          <option>Debit Card</option>
+          <option>PayPal</option>
+        </select><br><br>
+        <div class="payment-icons">
+        <img src="images/visa.png" alt="Visa">
+        <img src="images/mastercard.png" alt="MasterCard">
+        <img src="images/paypal.png" alt="PayPal">
+      </div>
+
+        <button type="submit">Confirm Payment</button>
+      </form>
+      <a href="#" class="close">Close</a>
+    </div>
+  </div>
+
+  <div id="pay-premium-6" class="modal payment-modal">
+    <div class="modal-content">
+      <h2>Payment</h2>
+      <form>
+        <input type="text" value="Premium - 6 months" readonly><br><br>
+        <input type="text" value="40800 Lek" readonly><br><br>
+
+        <label>Name:</label><br>
+        <input type="text" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" required><br><br>
+
+        <label>Payment Method:</label><br>
+        <select>
+          <option>Credit Card</option>
+          <option>Debit Card</option>
+          <option>PayPal</option>
+        </select><br><br>
+        <div class="payment-icons">
+        <img src="images/visa.png" alt="Visa">
+        <img src="images/mastercard.png" alt="MasterCard">
+        <img src="images/paypal.png" alt="PayPal">
+      </div>
+
+        <button type="submit">Confirm Payment</button>
+      </form>
+      <a href="#" class="close">Close</a>
+    </div>
+  </div>
+
+  <div id="pay-premium-12" class="modal payment-modal">
+    <div class="modal-content">
+      <h2>Payment</h2>
+      <form>
+        <input type="text" value="Premium - 1 year" readonly><br><br>
+        <input type="text" value="76800 Lek" readonly><br><br>
+
+        <label>Name:</label><br>
+        <input type="text" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" required><br><br>
+
+        <label>Payment Method:</label><br>
+        <select>
+          <option>Credit Card</option>
+          <option>Debit Card</option>
+          <option>PayPal</option>
+        </select><br><br>
+        <div class="payment-icons">
+        <img src="images/visa.png" alt="Visa">
+        <img src="images/mastercard.png" alt="MasterCard">
+        <img src="images/paypal.png" alt="PayPal">
+      </div>
+
+        <button type="submit">Confirm Payment</button>
+      </form>
+      <a href="#" class="close">Close</a>
+    </div>
+  </div>
+
+
+
+  <div id="pay-elite-1" class="modal payment-modal">
+    <div class="modal-content">
+      <h2>Payment</h2>
+      <form>
+        <input type="text" value="Elite - 1 month" readonly><br><br>
+        <input type="text" value="12000 Lek" readonly><br><br>
+
+        <label>Name:</label><br>
+        <input type="text" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" required><br><br>
+
+        <label>Payment Method:</label><br>
+        <select>
+          <option>Credit Card</option>
+          <option>Debit Card</option>
+          <option>PayPal</option>
+        </select><br><br>
+        <div class="payment-icons">
+        <img src="images/visa.png" alt="Visa">
+        <img src="images/mastercard.png" alt="MasterCard">
+        <img src="images/paypal.png" alt="PayPal">
+      </div>
+
+        <button type="submit">Confirm Payment</button>
+      </form>
+      <a href="#" class="close">Close</a>
+    </div>
+  </div>
+<!-- ELITE - 3 MONTHS -->
+<div id="pay-elite-3" class="modal payment-modal">
+  <div class="modal-content">
+    <h2>Payment</h2>
+
+    <form>
+      <input type="text" value="Elite - 3 months" readonly><br><br>
+      <input type="text" value="32400 Lek" readonly><br><br>
+
+      <label>Name:</label><br>
+      <input type="text" required><br><br>
+
+      <label>Email:</label><br>
+      <input type="email" required><br><br>
+
+      <label>Payment Method:</label><br>
+      <select>
+        <option>Credit Card</option>
+        <option>Debit Card</option>
+        <option>PayPal</option>
+      </select><br><br>
+      <div class="payment-icons">
+        <img src="images/visa.png" alt="Visa">
+        <img src="images/mastercard.png" alt="MasterCard">
+        <img src="images/paypal.png" alt="PayPal">
+      </div>
+
+      <button type="submit">Confirm Payment</button>
+    </form>
+
+    <a href="#" class="close">Close</a>
+  </div>
+</div>
+<!-- ELITE - 6 MONTHS -->
+<div id="pay-elite-6" class="modal payment-modal">
+  <div class="modal-content">
+    <h2>Payment</h2>
+
+    <form>
+      <input type="text" value="Elite - 6 months" readonly><br><br>
+      <input type="text" value="61200 Lek" readonly><br><br>
+
+      <label>Name:</label><br>
+      <input type="text" required><br><br>
+
+      <label>Email:</label><br>
+      <input type="email" required><br><br>
+
+      <label>Payment Method:</label><br>
+      <select>
+        <option>Credit Card</option>
+        <option>Debit Card</option>
+        <option>PayPal</option>
+      </select><br><br>
+      <div class="payment-icons">
+        <img src="images/visa.png" alt="Visa">
+        <img src="images/mastercard.png" alt="MasterCard">
+        <img src="images/paypal.png" alt="PayPal">
+      </div>
+
+      <button type="submit">Confirm Payment</button>
+    </form>
+
+    <a href="#" class="close">Close</a>
+  </div>
+</div>
+<!-- ELITE - 12 MONTHS -->
+<div id="pay-elite-12" class="modal payment-modal">
+  <div class="modal-content">
+    <h2>Payment</h2>
+
+    <form>
+      <input type="text" value="Elite - 1 year" readonly><br><br>
+      <input type="text" value="115200 Lek" readonly><br><br>
+
+      <label>Name:</label><br>
+      <input type="text" required><br><br>
+
+      <label>Email:</label><br>
+      <input type="email" required><br><br>
+
+      <label>Payment Method:</label><br>
+      <select>
+        <option>Credit Card</option>
+        <option>Debit Card</option>
+        <option>PayPal</option>
+      </select><br><br>
+      <div class="payment-icons">
+        <img src="images/visa.png" alt="Visa">
+        <img src="images/mastercard.png" alt="MasterCard">
+        <img src="images/paypal.png" alt="PayPal">
+      </div>
+
+      <button type="submit">Confirm Payment</button>
+    </form>
+
+    <a href="#" class="close">Close</a>
+  </div>
+</div>
+</main>
+  <footer>
+    <p>&copy; 2026 OlympicLife | All Rights Reserved</p>
+  </footer>
+  <script>
+function toggleMenu() {
+  document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+</body>
+</html>
+

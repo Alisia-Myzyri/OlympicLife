@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Trainers - OlympicLife </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Meet Our Trainers</h1></header>
+<nav class="navbar">
+
+  <div class="menu-icon" onclick="toggleMenu()">☰</div>
+
+  <div class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="programs.html">Programs</a>
+    <a href="trainers.html">Trainers</a>
+    <a href="membership.html">Membership</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="contact.html">Contact</a>
+    <a href="about.html">About</a>
+  </div>
+
+</nav>
+
+  <section class="trainers-grid">
+    <div class="trainer-card">
+      <img src="images/trainer1.jpg" alt="Alex Johnson">
+      <h3>Alex Johnson</h3>
+      <p>Strength & Conditioning Specialist</p>
+      <a href="#alex-profile" class="btn">View Profile</a>
+    </div>
+
+    <div class="trainer-card">
+      <img src="images/trainer2.jpg" alt="Sophia Lee">
+      <h3>Sophia Lee</h3>
+      <p>Cardio & Endurance Coach</p>
+      <a href="#sophia-profile" class="btn">View Profile</a>
+    </div>
+
+    <div class="trainer-card">
+      <img src="images/trainer3.jpg" alt="Anna Smith">
+      <h3>Anna Smith</h3>
+      <p>Olympic Techniques Expert</p>
+      <a href="#anna-profile" class="btn">View Profile</a>
+    </div>
+  </section>
+
+  <!-- Modal Alex -->
+  <div id="alex-profile" class="modal">
+    <div class="modal-content">
+      <h2>Alex Johnson</h2>
+      <p> Specialist in strength and conditioning with over 10 years of experience. Expert in functional training and personalized programs for every level.</p>
+      <a href="#" class="close">Close</a>
+    </div>
+  </div>
+
+  <!-- Modal Sophia -->
+  <div id="sophia-profile" class="modal">
+    <div class="modal-content">
+      <h2>Sophia Lee</h2>
+      <p>Trainer specialized in cardio and endurance. Leads HIIT, cycling, and programs designed to improve energy and cardiovascular health.</p>
+      <a href="#" class="close">Close</a>
+    </div>
+  </div>
+
+  <!-- Modal Anna -->
+  <div id="anna-profile" class="modal">
+    <div class="modal-content">
+      <h2>Anna Smith</h2>
+      <p>Expert in Olympic techniques. Has worked with professional athletes and offers advanced programs for competition preparation.</p>
+      <a href="#" class="close">Close</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 OlympicLife | All Rights Reserved</p>
+  </footer>
+  <script>
+function toggleMenu() {
+  document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+</body>
+</html>
+

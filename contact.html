@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact - OlympicLife </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Contact OlympicLife </h1></header>
+    <nav class="navbar">
+
+  <div class="menu-icon" onclick="toggleMenu()">☰</div>
+
+  <div class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="programs.html">Programs</a>
+    <a href="trainers.html">Trainers</a>
+    <a href="membership.html">Membership</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="contact.html">Contact</a>
+    <a href="about.html">About</a>
+  </div>
+
+</nav>
+<section class="contact-section">
+  <div class="contact-container">
+    <!-- Form -->
+    <div class="contact-form">
+      <h2>Send us a message</h2>
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+
+    <!-- Info + Map -->
+    <div class="contact-info">
+      <h2>Our Location</h2>
+      <p>123 Fitness Street, Tirana, Albania</p>
+      <p>Phone: +355 68 123 4567</p>
+      <p>Email: info@olympiclife.com</p>
+
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d25248.23564599182!2d19.79950610429873!3d41.32731135647197!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1spalester!5e0!3m2!1sen!2s!4v1779178639005!5m2!1sen!2s" 
+        width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy">
+      </iframe>
+
+      <div class="social-icons">
+        <a href="#"><img src="images/facebook.png" alt="Facebook"></a>
+        <a href="#"><img src="images/instagram.png" alt="Instagram"></a>
+        <a href="#"><img src="images/tiktok.png" alt="TikTok"></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <footer>
+    <p>&copy; 2026 OlympicLife | All Rights Reserved</p>
+  </footer>
+  <script>
+function toggleMenu() {
+  document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+</body>
+</html>
